@@ -1,0 +1,20 @@
+{
+  "name": "gcp_pubsub",
+  "package": "google-cloud-pubsub",
+  "version": "1.0.0",
+  "title": "مكتبة gcp_pubsub — الرسائل والنشر والاشتراك في جوجل للغة APL",
+  "description": "الرسائل والنشر والاشتراك في جوجل. كلمات عربية للغة APL تلف حزمة google.cloud.pubsub_v1.",
+  "entry": "gcp_pubsub_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "google-cloud-pubsub"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "gcp_pubsub"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-gcp_pubsub"
+}

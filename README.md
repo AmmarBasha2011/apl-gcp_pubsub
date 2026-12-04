@@ -24,7 +24,7 @@ pip install google-cloud-pubsub
 
 ## الكلمات اللي بتضيفها
 
-**144 عنصراً عربياً** (الدوال: 141، الثوابت: 3).
+**142 عنصراً عربياً** (الدوال: 139، الثوابت: 3).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -39,7 +39,6 @@ pip install google-cloud-pubsub
 | `جوجل_بوب_سب_كلاود_بوبسوب_ف_1_أنواع_اكنوليدج_ريكويست` | `google.cloud.pubsub_v1.types.AcknowledgeRequest` | دالة |
 | `جوجل_بوب_سب_كلاود_بوبسوب_ف_1_أنواع_باتش_سيتينجس` | `google.cloud.pubsub_v1.types.BatchSettings` | دالة |
 | `جوجل_بوب_سب_كلاود_بوبسوب_ف_1_أنواع_بلاتفورم_لوجس_سيتينجس` | `google.cloud.pubsub_v1.types.PlatformLogsSettings` | دالة |
-| `جوجل_بوب_سب_كلاود_بوبسوب_ف_1_أنواع_بوبسوب_كلينت_تيليميتري` | `google.cloud.pubsub_v1.types.PubsubClientTelemetry` | دالة |
 | `جوجل_بوب_سب_كلاود_بوبسوب_ف_1_أنواع_بوبسوب_ميساج` | `google.cloud.pubsub_v1.types.PubsubMessage` | دالة |
 | `جوجل_بوب_سب_كلاود_بوبسوب_ف_1_أنواع_بوبليش_ريسبونس` | `google.cloud.pubsub_v1.types.PublishResponse` | دالة |
 | `جوجل_بوب_سب_كلاود_بوبسوب_ف_1_أنواع_بوبليش_ريكويست` | `google.cloud.pubsub_v1.types.PublishRequest` | دالة |
@@ -81,7 +80,6 @@ pip install google-cloud-pubsub
 | `جوجل_بوب_سب_كلاود_بوبسوب_ف_1_أنواع_قائمة_سوبسكريبتيونس_ريسبونس` | `google.cloud.pubsub_v1.types.ListSubscriptionsResponse` | دالة |
 | `جوجل_بوب_سب_كلاود_بوبسوب_ف_1_أنواع_قائمة_سوبسكريبتيونس_ريكويست` | `google.cloud.pubsub_v1.types.ListSubscriptionsRequest` | دالة |
 | `جوجل_بوب_سب_كلاود_بوبسوب_ف_1_أنواع_كلاود_ستوراج_إعداد` | `google.cloud.pubsub_v1.types.CloudStorageConfig` | دالة |
-| `جوجل_بوب_سب_كلاود_بوبسوب_ف_1_أنواع_كومبريسيون` | `google.cloud.pubsub_v1.types.Compression` | دالة |
 | `جوجل_بوب_سب_كلاود_بوبسوب_ف_1_أنواع_موديفي_اك_موعد_نهائي_ريكويست` | `google.cloud.pubsub_v1.types.ModifyAckDeadlineRequest` | دالة |
 | `جوجل_بوب_سب_كلاود_بوبسوب_ف_1_أنواع_موديفي_بوش_إعداد_ريكويست` | `google.cloud.pubsub_v1.types.ModifyPushConfigRequest` | دالة |
 | `جوجل_بوب_سب_كلاود_بوبسوب_ف_1_أنواع_ميساج_ترانسفورم` | `google.cloud.pubsub_v1.types.MessageTransform` | دالة |

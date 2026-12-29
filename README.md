@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة gcp_pubsub للغة APL
 
 الرسائل والنشر والاشتراك في جوجل. كلمات عربية للغة APL تلف حزمة Python الحقيقية `google.cloud.pubsub_v1`.
